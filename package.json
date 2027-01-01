@@ -1,0 +1,12 @@
+{
+  "name": "cafe-demo",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node dev.mjs",
+    "test": "node --test test/"
+  }
+}

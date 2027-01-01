@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Demo Cafe</title>
+  <meta name="theme-color" content="#F7F5F2">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+  <link rel="stylesheet" href="/app/app.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <button class="brand" data-go="home" id="brand">Demo Cafe</button>
+      <div class="langs" role="group" aria-label="Til / Язык">
+        <button data-lang="ru">RU</button><button data-lang="uz">UZ</button>
+      </div>
+    </header>
+
+    <main id="view" tabindex="-1"></main>
+
+    <div id="cartbar" class="cartbar" hidden>
+      <button class="cartbar-btn" data-go="cart">
+        <span class="cartbar-count" id="cartbar-count"></span>
+        <span id="cartbar-label"></span>
+        <span class="cartbar-sum" id="cartbar-sum"></span>
+      </button>
+    </div>
+
+    <nav class="tabs" id="tabs">
+      <button data-go="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 10v11h6v-6h6v6h6V10z"/></svg><span data-t="tabHome"></span></button>
+      <button data-go="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v2H5zm0 7h14v2H5zm0 7h9v2H5z"/></svg><span data-t="tabMenu"></span></button>
+      <button data-go="cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 14H7zm3 0a3 3 0 0 1 6 0h-2a1 1 0 0 0-2 0z"/></svg><span data-t="tabCart"></span><i class="badge" id="badge" hidden></i></button>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script type="module" src="/app/app.js"></script>
+</body>
+</html>
